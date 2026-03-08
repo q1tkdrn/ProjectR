@@ -1,0 +1,28 @@
+ManifestFileVersion: 0
+CRC: 2226368074
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: a664a5ba9e32764229b923bd8affda90
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 254d8d394b16d9f07eea37ce565ddd07
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: a664a5ba9e32764229b923bd8affda90
+HashAppended: 0
+ClassTypes:
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 49
+  Script: {instanceID: 0}
+- Class: 83
+  Script: {instanceID: 0}
+- Class: 213
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Resources/Music/Rainbow/AlbumArt.jpg
+- Assets/Resources/Music/Rainbow/music.json
+- Assets/Resources/Music/Rainbow/Music.mp3
+Dependencies: []

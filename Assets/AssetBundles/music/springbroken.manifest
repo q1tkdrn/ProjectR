@@ -1,0 +1,28 @@
+ManifestFileVersion: 0
+CRC: 1348498516
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 7bf1fe75326d5ab18ec309fa6a16fab2
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 254d8d394b16d9f07eea37ce565ddd07
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 7bf1fe75326d5ab18ec309fa6a16fab2
+HashAppended: 0
+ClassTypes:
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 49
+  Script: {instanceID: 0}
+- Class: 83
+  Script: {instanceID: 0}
+- Class: 213
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Resources/Music/SpringBroken/AlbumArt.jpg
+- Assets/Resources/Music/SpringBroken/music.json
+- Assets/Resources/Music/SpringBroken/music.mp3
+Dependencies: []

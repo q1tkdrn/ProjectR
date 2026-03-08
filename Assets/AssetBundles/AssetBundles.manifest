@@ -1,0 +1,10 @@
+ManifestFileVersion: 0
+CRC: 3582697872
+AssetBundleManifest:
+  AssetBundleInfos:
+    Info_0:
+      Name: music/rainbow
+      Dependencies: {}
+    Info_1:
+      Name: music/springbroken
+      Dependencies: {}
